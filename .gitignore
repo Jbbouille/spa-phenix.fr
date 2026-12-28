@@ -1,4 +1,5 @@
-# Documents internes (maquette) et photos d'origine : restent en local
+# Documents internes (maquette, liste des tâches) et photos d'origine : restent en local
+TODO.md
 docs/
 sources/
 .idea/
