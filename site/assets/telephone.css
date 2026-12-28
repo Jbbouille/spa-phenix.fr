@@ -1,0 +1,87 @@
+/* Réglages de la maquette téléphone (760 px et moins). Chaque classe porte les écarts avec le style en ligne
+   de l'élément, d'où les !important. */
+.t1 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 24px !important; padding-bottom: 24px !important; gap: 32px !important; }
+.t2 { flex: 1 1 100% !important; flex-direction: column !important; gap: 20px !important; }
+.t3 { font-size: 43px !important; }
+.t4 { flex-direction: column !important; align-items: stretch !important; gap: 12px !important; }
+.t5 { display: block !important; }
+.t6 { flex: 1 1 100% !important; height: 80px !important; object-position: center 70% !important; }
+.t7 { height: 44px !important; }
+.t8 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 24px !important; padding-bottom: 24px !important; gap: 24px !important; }
+.t9 { font-size: 31px !important; }
+.t10 { gap: 0px !important; }
+.t11 { background: initial !important; border: initial !important; border-radius: initial !important; flex-direction: initial !important; border-top: 1px solid #CFDEE8 !important; padding: 15px 0 !important; align-items: center !important; justify-content: space-between !important; gap: 16px !important; }
+.t12 { flex: initial !important; line-height: 1.45 !important; }
+.t13 { flex: 1 1 100% !important; height: 60px !important; }
+.t14 { flex: 1 1 100% !important; flex-direction: column !important; }
+.t15 { padding-top: 32px !important; }
+.t16 { padding-left: 20px !important; padding-right: 20px !important; padding-bottom: 28px !important; gap: 16px !important; }
+.t17 { flex: 1 1 100% !important; }
+.t18 { gap: 30px !important; }
+.t19 { flex-direction: row !important; gap: 16px !important; }
+.t20 { width: 34px !important; font-size: 40px !important; }
+.t21 { padding: 22px 20px !important; }
+.t22 { flex: 2 1 100% !important; flex-direction: column !important; }
+.t23 { font-size: 15px !important; }
+.t24 { width: 36% !important; font-size: 14px !important; padding: 10px 6px !important; padding-left: 0 !important; }
+.t25 { font-size: 14px !important; padding: 10px 6px !important; padding-top: 12px !important; }
+.t26 { width: 24% !important; font-size: 14px !important; padding: 10px 6px !important; padding-top: 12px !important; }
+.t27 { width: 20% !important; font-size: 14px !important; padding: 10px 6px !important; padding-right: 0 !important; }
+.t28 { padding: 14px 6px !important; padding-left: 0 !important; }
+.t29 { padding: 14px 6px !important; }
+.t30 { font-size: 22px !important; padding: 14px 6px !important; padding-right: 0 !important; }
+.t31 { flex: 1 1 100% !important; padding: 28px 22px !important; flex-direction: column !important; }
+.t32 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 24px !important; padding-bottom: 24px !important; gap: 28px !important; }
+.t33 { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)) !important; gap: 28px !important; }
+.t34 { padding: 20px !important; }
+.t35 { font-size: 17px !important; }
+.t36 { columns: initial !important; column-gap: initial !important; }
+.t37 { break-inside: initial !important; margin-bottom: 4px !important; }
+.t38 { display: block !important; align-self: stretch !important; }
+.t39 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 24px !important; padding-bottom: 24px !important; gap: 20px !important; }
+.t40 { flex: 2 1 100% !important; }
+.t41 { padding: 16px 0 !important; }
+.t42 { flex-direction: column !important; }
+.t43 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 30px !important; padding-bottom: 20px !important; gap: 26px !important; }
+.t44 { flex: 1 1 100% !important; flex-direction: column !important; gap: 18px !important; }
+.t45 { font-size: 40px !important; }
+.t46 { font-size: 18px !important; }
+.t47 { flex-direction: column !important; align-items: stretch !important; }
+.t48 { flex: 1 1 100% !important; height: 300px !important; }
+.t49 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 40px !important; padding-bottom: 40px !important; gap: 24px !important; }
+.t50 { gap: 24px !important; }
+.t51 { font-size: 24px !important; }
+.t52 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 40px !important; padding-bottom: 40px !important; gap: 26px !important; }
+.t53 { flex: 1 1 100% !important; height: 240px !important; }
+.t54 { flex: 1 1 100% !important; flex-direction: column !important; gap: 16px !important; }
+.t55 { height: 200px !important; }
+.t56 { flex: 0 1 100% !important; height: 300px !important; }
+.t57 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 40px !important; padding-bottom: 26px !important; }
+.t58 { flex: 1 1 100% !important; height: 210px !important; }
+.t59 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 36px !important; padding-bottom: 40px !important; gap: 24px !important; }
+.t60 { gap: 16px !important; padding: 20px 0 !important; }
+.t61 { flex: 0 0 30px !important; font-size: 38px !important; }
+.t62 { flex-direction: column !important; gap: 8px !important; }
+.t63 { font-size: 24px !important; flex: 0 0 auto !important; }
+.t64 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 32px !important; padding-bottom: 40px !important; gap: 24px !important; }
+.t65 { font-size: 64px !important; }
+.t66 { width: 34% !important; padding: 10px 6px !important; padding-left: 0 !important; }
+.t67 { width: 66% !important; padding: 10px 6px !important; }
+.t68 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 30px !important; padding-bottom: 40px !important; flex-wrap: wrap-reverse !important; gap: 26px !important; }
+.t69 { height: 90px !important; }
+.t70 { padding: 22px !important; min-height: 200px !important; }
+.t71 { font-size: 29px !important; }
+.t72 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 26px !important; padding-bottom: 8px !important; }
+.t73 { font-size: 38px !important; }
+.t74 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 20px !important; padding-bottom: 40px !important; gap: 22px !important; }
+.t75 { gap: 32px !important; }
+.t76 { flex: 2 1 100% !important; flex-direction: column !important; gap: 32px !important; }
+.t77 { font-size: 25px !important; }
+.t78 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+.t79 { flex: 1 1 100% !important; padding: 24px 20px !important; flex-direction: column !important; }
+.t80 { padding: 10px 6px !important; padding-left: 0 !important; }
+.t81 { padding: 10px 6px !important; }
+.t82 { flex: 1 1 100% !important; height: 260px !important; }
+.t83 { padding-left: 20px !important; padding-right: 20px !important; padding-top: 36px !important; padding-bottom: 40px !important; gap: 26px !important; }
+.t84 { flex: 1 1 100% !important; height: 220px !important; }
+.t85 { flex: 1 1 100% !important; height: 160px !important; }
