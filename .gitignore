@@ -1,0 +1,5 @@
+# Documents internes (maquette) et photos d'origine : restent en local
+docs/
+sources/
+.idea/
+.claude/
