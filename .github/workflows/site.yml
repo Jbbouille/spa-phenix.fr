@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "attente/**"
       - ".github/workflows/site.yml"
   workflow_dispatch:
 
@@ -27,7 +28,8 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          # Page d'attente. Pour remettre le site complet en ligne : path: site
+          path: attente
 
   # Job séparé : laisse à GitHub le temps de lister le fichier envoyé
   # (sinon, erreur « No artifacts named github-pages » de temps en temps).

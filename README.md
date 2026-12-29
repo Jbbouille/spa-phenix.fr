@@ -6,6 +6,12 @@ Site statique (HTML, CSS, un peu de JS), sans build : le dossier `site/` est pub
 sur GitHub Pages à chaque push sur `main` (`.github/workflows/site.yml`). Voir « Avant la mise en ligne ».
 Le site de l'Espace Phénix est dans un dépôt séparé : https://github.com/Jbbouille/espace-phenix.fr
 
+## Page d'attente (depuis le 29 décembre 2026)
+
+À la demande de Marie-Aude, c'est le dossier `attente/` qui est publié, et non `site/`.
+Le site complet reste intact dans `site/`. Pour le remettre en ligne : dans `.github/workflows/site.yml`,
+remplacer `path: attente` par `path: site`.
+
 ## Voir en local
 
 ```
